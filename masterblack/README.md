@@ -74,7 +74,7 @@
 ### Installation
 ```bash
 # Clone repository
-git clone https://github.com/username/masterblack-band-app.git
+git clone https://github.com/zaktoun/masterblack.git
 cd masterblack-band-app
 
 # Install dependencies
@@ -175,16 +175,16 @@ bun run db:seed
 
 ## 🤝 Contributing
 
-**Dikembangkan dengan ❤️ oleh [Your Name]** - Seorang Fullstack Developer yang passionate dengan musik dan teknologi.
+**Dikembangkan dengan ❤️ oleh [zaktoun]** - Seorang Fullstack Developer yang passionate dengan musik dan teknologi.
 
 ### 🌟 Why I Built This
 Sebagai musician sekaligus developer, saya melihat banyak band Indonesia kesulitan mengorganisir kegiatan mereka. Aplikasi ini lahir dari pengalaman pribadi dan keinginan untuk membantu komunitas musik Indonesia berkembang lebih baik.
 
 ### 📧 Get in Touch
-- 📧 Email: your.email@example.com
-- 🐙 GitHub: github.com/yourusername
-- 💼 LinkedIn: linkedin.com/in/yourusername
-- 🎵 Instagram: @yourusername
+- 📧 Email: zaktounshine@gmail.com
+- 🐙 GitHub: github.com/zaktoun
+- 💼 LinkedIn: linkedin.com/in/zaktoun
+- 🎵 Instagram: @kokojo_kopi
 
 ### 🔥 How to Contribute
 1. Fork the repository
@@ -197,7 +197,7 @@ Sebagai musician sekaligus developer, saya melihat banyak band Indonesia kesulit
 
 <div align="center">
 
-**© 2024 [Your Name] - All Rights Reserved**
+**© 2024 [zaktoun] - All Rights Reserved**
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
